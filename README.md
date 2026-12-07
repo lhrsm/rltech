@@ -106,3 +106,17 @@ npm install
 npm run dev
 ```
 O frontend estará acessível em: `http://localhost:5173`.
+
+---
+
+## Variáveis de Ambiente
+
+| Variável | Onde | Para quê |
+|---|---|---|
+| `VITE_API_URL` | `frontend/.env` ou hospedagem do frontend | Endereço da API (ex.: `https://api.rltechtasks.com/api`). Padrão local: `http://localhost:8000/api`. |
+| `CORS_ORIGINS` | API | Origens autorizadas, separadas por vírgula. Padrão: `https://rltechtasks.com`, `https://www.rltechtasks.com` e o ambiente local. |
+| `LEADS_ADMIN_TOKEN` | API | Token da rota `GET /api/leads` (cabeçalho `X-Admin-Token`). Sem ele, a rota responde 404. |
+| `PORT` / `HOST` | API | Porta e interface de escuta (padrão `8000` / `0.0.0.0`). |
+
+O simulador n8n chama `POST /api/automations/trigger` e a barra de telemetria `GET /api/system/metrics`; sem a API, ambos mostram dados de demonstração.
+

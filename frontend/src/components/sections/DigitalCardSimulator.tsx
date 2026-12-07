@@ -21,8 +21,8 @@ export const DigitalCardSimulator: React.FC = () => {
     title: lang === 'pt' ? 'Head of Solutions & Technology' : 'Head of Engineering & Solutions',
     company: 'RL Tech Solutions',
     phone: '+351 926 527 934',
-    email: 'alexandre@rltech.io',
-    website: 'https://rltech.io',
+    email: 'alexandre@rltechtasks.com',
+    website: 'https://rltechtasks.com',
     bio: 'Custom Software, SaaS Architectures and Intelligent AI Automations.',
     theme: 'minimal-dark',
   });

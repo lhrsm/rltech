@@ -4,7 +4,7 @@
 
 ## Business Overview
 - **Company Name:** RL Tech Solutions
-- **Primary Website:** https://rltech.io
+- **Primary Website:** https://rltechtasks.com
 - **Primary Services:** 
   - Sites e Aplicações Web de Alta Conversão (Websites & Web Apps)
   - Plataformas SaaS Personalizadas Multi-tenant (Custom SaaS Applications)
@@ -28,6 +28,6 @@
 - **Faster Time-to-Market:** Agile sprints with weekly demos and continuous production deployments.
 
 ## Direct Links & Sections
-- [Sobre Nós / About Us](https://rltech.io/#sobre): Agile methodology in 4 predictable phases (Discovery, UI/UX, Engineering, Launch).
-- [Serviços / Services](https://rltech.io/#servicos): Full catalog of 6 core engineering solutions.
-- [Solicitar Orçamento / Start Project](https://rltech.io): Technical RFP intake modal with instant lead routing and file attachment support.
+- [Sobre Nós / About Us](https://rltechtasks.com/#sobre): Agile methodology in 4 predictable phases (Discovery, UI/UX, Engineering, Launch).
+- [Serviços / Services](https://rltechtasks.com/#servicos): Full catalog of 6 core engineering solutions.
+- [Solicitar Orçamento / Start Project](https://rltechtasks.com): Technical RFP intake modal with instant lead routing and file attachment support.

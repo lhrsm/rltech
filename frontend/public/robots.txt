@@ -1,4 +1,4 @@
-# robots.txt for RL Tech Solutions (https://rltech.io)
+# robots.txt for RL Tech Solutions (https://rltechtasks.com)
 User-agent: *
 Allow: /
 
@@ -16,4 +16,4 @@ User-agent: PerplexityBot
 Allow: /
 
 # Sitemap Location
-Sitemap: https://rltech.io/sitemap.xml
+Sitemap: https://rltechtasks.com/sitemap.xml
