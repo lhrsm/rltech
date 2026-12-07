@@ -1,0 +1,7 @@
+# security.txt (RFC 9116) — rltechtasks.com
+# Para relatar vulnerabilidades de segurança neste site / To report security vulnerabilities on this site.
+
+Contact: mailto:Ricardoliveira2974@gmail.com
+Expires: 2027-12-07T00:00:00.000Z
+Preferred-Languages: pt, en
+Canonical: https://rltechtasks.com/.well-known/security.txt

@@ -1,0 +1,51 @@
+# RL Tech Solutions — Full Reference & Architecture Documentation
+
+## Institutional Details
+- Organization: RL Tech Solutions — Enterprise Software Engineering & Automation Studio
+- Founder: Ricardo Oliveira
+- Headquarters: São Paulo, SP · Brasil (global remote delivery)
+- Primary Website: https://rltechtasks.com
+- WhatsApp: +55 (11) 93941-8541 (https://wa.me/5511939418541)
+- Email: Ricardoliveira2974@gmail.com
+
+## Core Services (6 Engineering Areas)
+1. SaaS & Enterprise Core: multi-tenant architecture, RBAC, Stripe billing, microservices.
+2. Web Applications & High-Performance Sites: SSR, technical SEO, fast time-to-first-byte.
+3. Mobile Engineering (iOS & Android): React Native, offline-first sync, biometrics.
+4. Headless E-Commerce: sub-second checkout, anti-fraud, ERP and NF-e integrations.
+5. Smart Digital Card & NFC Profiles: contactless sharing with dynamic vCard 3.0 and QR Code.
+6. n8n Automations & Artificial Intelligence: LLM pipelines, WhatsApp Business and CRM integrations.
+
+## Interactive Platform Modules
+- Engineering Services Matrix (https://rltechtasks.com/#servicos): detailed catalog of the 6 areas.
+- n8n & AI Workflow Simulator (https://rltechtasks.com/#engenharia): node graph executed through the API (POST /api/automations/trigger) with latency telemetry.
+- Digital Card NFC & vCard Simulator (https://rltechtasks.com/#cartao-digital): real-time profile, card preview, .vcf download (vCard 3.0) and QR Code.
+- Scope & Investment Calculator (https://rltechtasks.com/#calculadora): weeks, engineering hours per discipline and recommended squad, converted into an RFP in one click.
+- Project Request (RFP): technical intake form with lead qualification, SLA rules and file attachment.
+- Command Menu (Ctrl/⌘ + K): keyboard navigation to every section and action.
+- About & Methodology (https://rltechtasks.com/#sobre): 4 phases — Discovery, UI/UX, Engineering, Launch.
+
+## Public API (same domain, /api)
+- GET  /api/system/health — service status.
+- GET  /api/system/metrics — system telemetry.
+- POST /api/leads — project request (RFP) intake and qualification.
+- POST /api/estimates/calculate — scope and investment estimate.
+- POST /api/vcard/generate — vCard 3.0 (.vcf) file.
+- GET  /api/vcard/qr — QR Code PNG.
+- POST /api/automations/trigger — n8n workflow simulation.
+
+## Technology Stack
+- Frontend: React 19, TypeScript, Vite, Tailwind CSS, Lucide Icons.
+- Backend: Python, FastAPI, Pydantic, Uvicorn.
+- Integrations: Google Apps Script webhook (lead routing), n8n, vCard 3.0, QR Code.
+- Hosting: Vercel (frontend and API on the same domain, SSL/TLS).
+
+## Core Keywords & Semantic Clusters
+- Desenvolvimento de Software Sob Medida
+- Software House São Paulo
+- Desenvolvimento de SaaS Multi-tenant
+- Aplicativos iOS e Android React Native
+- E-commerce Headless com Integração ERP
+- Cartão Digital NFC e vCard
+- Automação de Processos com n8n e Inteligência Artificial
+- Agentes de IA para WhatsApp e CRM

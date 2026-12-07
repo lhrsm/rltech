@@ -1,0 +1,18 @@
+/* TEAM */
+Founder: Ricardo Oliveira
+Contact: Ricardoliveira2974@gmail.com
+WhatsApp: +55 (11) 93941-8541
+From: São Paulo, SP, Brasil
+
+Development: LM StartUp — Equipe de Engenharia e Desenvolvimento de Software
+Location: Salvador, BA, Brasil
+
+/* SITE */
+Name: RL Tech Solutions
+URL: https://rltechtasks.com
+Last update: 2026/12/07
+Language: Português (pt-BR)
+Standards: HTML5, CSS3, WCAG AA, Schema.org, vCard 3.0 (RFC 2426), RFC 9116 (security.txt)
+Components: React 19, TypeScript, Vite, Tailwind CSS, Lucide Icons, FastAPI (Python), Pydantic
+Hosting: Vercel
+Typography: Inter, JetBrains Mono
